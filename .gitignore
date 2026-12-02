@@ -1,0 +1,38 @@
+# Chrome extension
+*.crx
+*.pem
+*.zip
+build/
+dist/
+web-ext-artifacts/
+
+# Depends
+node_modules/
+.pnp
+.pnp.js
+
+# Env variable
+.env
+.env.local
+.env.*.local
+
+# Logs and cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+.vite/
+.parcel-cache/
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
