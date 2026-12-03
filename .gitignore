@@ -24,6 +24,7 @@ pnpm-debug.log*
 .cache/
 .vite/
 .parcel-cache/
+_metadata/
 
 # System files
 .DS_Store
