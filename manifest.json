@@ -1,0 +1,88 @@
+{
+  "manifest_version": 3,
+  "name": "Zapper",
+  "version": "0.0.1",
+  "description": "Redirects YouTube videos to the youtube-nocookie.com embed player.",
+  "author": "Fransolet Justin (justinFransolet) - https://github.com/justinFransolet",
+  "icons": {
+    "16": "icons/cookie_active_16.png",
+    "48": "icons/cookie_active_48.png",
+    "128": "icons/cookie_active_128.png"
+  },
+  "permissions": [
+  "storage",
+  "declarativeNetRequest",
+  "declarativeNetRequestWithHostAccess",
+  "tabs",
+  "alarms",
+  "downloads",
+  "contextMenus"
+  ],
+  "commands": {
+    "toggle-extension": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Toggle Zapper mode on/off"
+    }
+  },
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://www.youtube-nocookie.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/cookie_active_16.png",
+      "48": "icons/cookie_active_48.png",
+      "128": "icons/cookie_active_128.png"
+    }
+  },
+  "options_ui": {
+    "page": "popup/popup.html",
+    "open_in_tab": false
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icons/*",
+        "player/player.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "resources": [
+        "popup/settings.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
