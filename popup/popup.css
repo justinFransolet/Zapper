@@ -1,26 +1,21 @@
-/* ==========================================================================
-   NOUVELLE PALETTE & STYLE "ZAPPER COOKIE" - popup.css
-   ========================================================================== */
-
 :root,
 body.theme-dark {
-  /* Thème Sombre : Nuit Étoilée & Cookie Velvet Rouge */
-  --bg-primary: #0d0b1a;         /* Bleu-nuit très sombre et mystérieux (fond du logo) */
-  --bg-secondary: #1a1733;       /* Indigo-violet profond pour les cartes */
-  --bg-tertiary: #2a254d;        /* Teinte de focus et boutons inactifs */
-  --border-color: #3b3463;       /* Contour cookie-nuit chaleureux */
-  --text-primary: #ffffff;       /* Blanc pur pour la clarté */
-  --text-secondary: #baaed4;     /* Lavande douce pour les sous-titres/miettes */
-  --text-tertiary: #71669c;      /* Miettes et ombres atténuées */
-  --accent-color: #ef2d3a;       /* Rouge vif intense du cookie (Masse active) */
-  --accent-secondary: #ff505c;   /* Rouge-rose clair des éclats */
-  --success-color: #3dd378;      /* Vert-menthe vibrant pour l'activité */
-  --error-color: #ff334b;        /* Rouge-erreur vif */
-  --warning-color: #dca668;      /* Biscuit doré pour les alertes/notifications */
-  --surface-tint: rgba(239, 45, 58, 0.06); /* Reflet léger rouge velours */
+  --bg-primary: #0d0b1a;
+  --bg-secondary: #1a1733;
+  --bg-tertiary: #2a254d;
+  --border-color: #3b3463;
+  --text-primary: #ffffff;
+  --text-secondary: #baaed4;
+  --text-tertiary: #71669c;
+  --accent-color: #ef2d3a;
+  --accent-secondary: #ff505c;
+  --success-color: #3dd378;
+  --error-color: #ff334b;
+  --warning-color: #dca668;
+  --surface-tint: rgba(239, 45, 58, 0.06);
   --shadow: 0 6px 20px rgba(8, 6, 18, 0.5),
   0 2px 4px rgba(239, 45, 58, 0.1);
-  --border-radius-card: 20px;    /* Coins extra-arrondis et "bubbly" */
+  --border-radius-card: 20px;
   --transition: background-color 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
   border-color 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
   color 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
@@ -29,20 +24,19 @@ body.theme-dark {
   box-shadow 0.25s ease;
 }
 
-/* Thème Clair : Pâte à Cookie & Confiture de Baies */
 body.theme-light {
-  --bg-primary: #fbfaf0;         /* Blanc crème/pâte à cookie douce */
-  --bg-secondary: #f4efe1;       /* Biscuit/Vanille gourmand pour les cartes */
-  --bg-tertiary: #e8deb8;        /* Teinte plus cuite pour le survol */
-  --border-color: #dcc995;       /* Miettes dorées pour les contours */
-  --text-primary: #2c120c;       /* Chocolat noir très sombre (comme les pépites du logo) */
-  --text-secondary: #6e4f3a;     /* Chocolat-biscuit pour le texte secondaire */
-  --text-tertiary: #9e795c;      /* Doré atténué */
-  --accent-color: #cb1c2b;       /* Rouge confiture de baies vif */
-  --accent-secondary: #ef2d3a;   /* Éclat rouge cookie */
-  --success-color: #2b8a3e;      /* Vert-naturel foncé */
-  --error-color: #ae1624;        /* Rouge-confiture foncé pour l'erreur */
-  --warning-color: #dca668;      /* Biscuit doré pour l'avertissement */
+  --bg-primary: #fbfaf0;
+  --bg-secondary: #f4efe1;
+  --bg-tertiary: #e8deb8;
+  --border-color: #dcc995;
+  --text-primary: #2c120c;
+  --text-secondary: #6e4f3a;
+  --text-tertiary: #9e795c;
+  --accent-color: #cb1c2b;
+  --accent-secondary: #ef2d3a;
+  --success-color: #2b8a3e;
+  --error-color: #ae1624;
+  --warning-color: #dca668;
   --surface-tint: rgba(203, 28, 43, 0.05);
   --shadow: 0 6px 18px rgba(44, 18, 12, 0.08),
   0 1px 3px rgba(44, 18, 12, 0.04);
