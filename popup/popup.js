@@ -634,7 +634,7 @@ document.addEventListener('DOMContentLoaded', () => {
         isEnabled = newState;
         updateMainUI();
         showSnackbar(
-            newState ? 'No cookie mode enabled' : 'No cookie mode disabled',
+            newState ? 'Zapper enabled' : 'Zapper disabled',
             newState ? 'success' : 'info'
         );
       } else {
